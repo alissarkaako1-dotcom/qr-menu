@@ -1,26 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --bg-main: #0F1722;        /* الكحلي الليلي */
+  --bg-surface: #172230;     /* سطح البطاقات */
+  --border-subtle: #2C3A4F;  /* الحدود */
+  --border-gold: #8C7343;    /* الحدود الذهبية */
+  --text-heading: #F4EFE6;   /* العاجي - العناوين */
+  --text-body: #C8C2B6;      /* الرمادي العاجي - الوصف */
+  --accent-gold: #C6A664;    /* الذهبي */
+  --accent-wine: #6E2332;    /* العنابي */
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-body);
 }
